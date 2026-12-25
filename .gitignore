@@ -1,0 +1,6 @@
+*.o
+*.a
+*.d
+*.out
+.vscode/
+/push_swap/push_swap
